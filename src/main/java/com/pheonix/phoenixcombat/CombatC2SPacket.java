@@ -44,7 +44,7 @@ public class CombatC2SPacket {
     private static void performAction(ServerPlayerEntity player, int action) {
         if (action == 2) {
             // A short game-style evasive movement boost; not a real-world technique.
-            player.addPotionEffect(new EffectInstance(Effects.MOVEMENT_SPEED, 16, 1, false, false));
+            player.addPotionEffect(new EffectInstance(Effects.SPEED, 16, 1, false, false));
             player.addPotionEffect(new EffectInstance(Effects.RESISTANCE, 6, 0, false, false));
             return;
         }
