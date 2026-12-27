@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="phoenixcombat"
+version="1.0.0"
+displayName="PHOENIX COMBAT"
+authors="Pheonix"
+description='''
+A Minecraft-style martial arts combat overhaul inspired by SIFU.
+Includes combo strikes, guarding, evasive movement, and player-versus-mob combat.
+'''
+
+[[dependencies.phoenixcombat]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36.2.39,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.phoenixcombat]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
